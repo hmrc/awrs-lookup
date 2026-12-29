@@ -4,7 +4,7 @@ import play.sbt.PlayImport.*
 object AppDependencies {
 
   private val domainVersion            = "13.0.0"
-  private val bootstrapVersion         = "10.8.0"
+  private val bootstrapVersion         = "10.10.0"
 
   val compile: Seq[ModuleID] = Seq(
     ws,
